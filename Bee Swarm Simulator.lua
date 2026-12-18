@@ -30,7 +30,7 @@ task.spawn(function()
             break
         end
 
-        task.wait(0.1)
+        task.wait(.1)
     end
 end)
 
@@ -52,7 +52,7 @@ task.spawn(function()
         pcall(function()
             ToolCollect:FireServer()
         end)
-        task.wait(0.7)
+        task.wait(.7)
     end
 end)
 
@@ -65,7 +65,7 @@ task.spawn(function()
         local root = char:WaitForChild("HumanoidRootPart")
 
         char:PivotTo(CFrame.new(punkty[i]))
-        task.wait(0.5)
+        task.wait(.5)
 
         while getgenv().move and getgenv().farmRunning do
             humanoid:MoveTo(punkty[i])
@@ -73,7 +73,7 @@ task.spawn(function()
             local startTime = os.clock()
 
             while getgenv().move and getgenv().farmRunning do
-                task.wait(0.2)
+                task.wait(.2)
 
                 if not char.Parent then
                     break
@@ -94,7 +94,7 @@ task.spawn(function()
                 })
             end)
 
-            task.wait(0.2)
+            task.wait(.2)
 
             local pollen = player.CoreStats.Pollen.Value
             local capacity = player.CoreStats.Capacity.Value
