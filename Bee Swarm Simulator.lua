@@ -1,4 +1,3 @@
---@ArceusMetadata:OnAmITwnMCUUXjByOwNfMHZAY103UERvZn9QKHtDXFFZVBUaZ0BDRQcQPF1nCgt/RkABTnRnSURoFyAjKAwWZkJSEU11WFQzNyIxPDwxdQxVfGlkQQRmY0h0SHFVBS0+KEFrcQ4bAR4OFBpxQA9SBlZDCX1TWX9FEgFHdDBYWGZANis7LB5mQkMDBW5CDnJgcHV5cTo6Vw0ncmlWFCl4WDcNNkMVPXR9An5yQgxfWlBDCzY=
 if getgenv().farmRunning then
     getgenv().farm = false
     getgenv().move = false
