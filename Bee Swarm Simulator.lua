@@ -13,6 +13,27 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local player = Players.LocalPlayer
 
+local UserInputService = game:GetService("UserInputService")
+
+task.spawn(function()
+    while getgenv().farmRunning do
+        if UserInputService:IsKeyDown(Enum.KeyCode.W)
+        or UserInputService:IsKeyDown(Enum.KeyCode.A)
+        or UserInputService:IsKeyDown(Enum.KeyCode.S)
+        or UserInputService:IsKeyDown(Enum.KeyCode.D)
+        or UserInputService:IsKeyDown(Enum.KeyCode.Space) then
+
+            getgenv().farm = false
+            getgenv().move = false
+            getgenv().farmRunning = false
+
+            break
+        end
+
+        task.wait(0.1)
+    end
+end)
+
 local ToolCollect = ReplicatedStorage.Events.ToolCollect
 local ActiveCommand = ReplicatedStorage.Events.PlayerActivesCommand
 local HiveCommand = ReplicatedStorage.Events.PlayerHiveCommand
